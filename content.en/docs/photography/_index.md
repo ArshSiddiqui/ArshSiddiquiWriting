@@ -11,6 +11,13 @@ Various pictures I've taken over time. Some might be deemed acceptable.
 ## 2026
 ___
 
+<!-- San Francisco -->
+<figure> <p style="text-align:center;"><img src="https://res.cloudinary.com/dqbixqcq4/image/upload/v1787623426/sf_chinatown_1_v0bjeo.jpg" style="width:90%; height: auto;"></p> <figcaption style="font-size: 11px; text-align:right;">Chinatown, San Francisco</figcaption> </figure>
+
+<figure> <p style="text-align:center;"><img src="https://res.cloudinary.com/dqbixqcq4/image/upload/v1787623072/sf_fidi_2_jmp21j.jpg" style="width:90%; height: auto;"></p>
+
+<figure> <p style="text-align:center;"><img src="https://res.cloudinary.com/dqbixqcq4/image/upload/v1787623071/sf_fidi_1_uzplsq.jpg" style="width:90%; height: auto;"></p> <figcaption style="font-size: 11px; text-align:right;">The Financial District, San Francisco</figcaption> </figure>
+
 <!-- Philadelphia -->
 <figure> <p style="text-align:center;"><img src="https://res.cloudinary.com/dqbixqcq4/image/upload/v1771853741/philly_30th_2026_f5n3un.jpg" style="width:90%; height: auto;"></p> <figcaption style="font-size: 11px; text-align:right;">30th St. Station, Philadelphia</figcaption> </figure>
 
