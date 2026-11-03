@@ -13,11 +13,21 @@ precaution, due to saving issues I've had on Goodreads in the past.
 ___
 <table style="table-layout: fixed; border-color: transparent"><tr style="border-color: transparent"><td width="50%" style="vertical-align: top; border-color: transparent">
 
+[Dance Dance Dance](2026/dance)
+
+[Memoirs of a Geisha](2026/memoirs_geisha)
+
+[Convenience Store Woman](2026/convenience_store_woman)
+
+[Satantango](2026/satantango)
+
 [Tinker Tailor Soldier Spy](2026/tinker_tailor_soldier_spy)
 
 [Tropic of Cancer](2026/tropic)
 
 [Status and Culture]()
+
+</td><td width="50%" style="vertical-align: top; border-color: transparent">
 
 [Towards Beauty](2026/towards_beauty)
 
@@ -28,8 +38,6 @@ ___
 [Waffle House Vistas](2026/waffle_house_vistas)
 
 [Society of the Spectacle]()
-
-</td><td width="50%" style="vertical-align: top; border-color: transparent">
 
 </td></tr></table>
 
